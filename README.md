@@ -29,7 +29,8 @@ Type a description, get a 360° panorama you can look around in a VR headset.
 - Use 8K for headsets. 12K and 16K won't open in many viewers.
 - Text often comes out misspelled. Ask for it on only 1–3 big signs or screens.
 - Put important things "at eye level". The top and bottom of a 360 image get stretched.
-- Start your prompt with: `Equirectangular 360 degree panorama, seamless left-right edges,`
+- Start your prompt with: `Equirectangular 360 degree panorama, 2:1 aspect ratio, seamless left-right edges,`
+  If the image still comes out the wrong shape, use the `_2x1` copy the app saves for you.
 
 ## Licence
 
