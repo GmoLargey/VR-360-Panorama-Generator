@@ -1,0 +1,2 @@
+# Enough for the Replicate (cloud) backend.
+pillow>=11

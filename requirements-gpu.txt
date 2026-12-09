@@ -1,0 +1,15 @@
+# Local GPU backend + free Real-ESRGAN upscaling (NVIDIA GPU, 12 GB+ VRAM).
+-r requirements.txt
+--extra-index-url https://download.pytorch.org/whl/cu132
+torch==2.15.0+cu132
+torchvision==0.29.2+cu132
+diffusers==0.43.0
+transformers==5.27.0
+accelerate==1.16.0
+bitsandbytes==0.50.2
+peft==0.22.0
+sentencepiece==0.2.3
+protobuf==7.37.0
+spandrel==0.4.2
+numpy==2.5.5
+huggingface-hub==2.6.0

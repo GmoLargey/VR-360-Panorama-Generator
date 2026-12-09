@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+models/
+outputs/
+app.log
+*.png
+!docs/*.png
